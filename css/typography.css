@@ -1,0 +1,167 @@
+  .font-mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, "Roboto Mono", monospace; }
+  .eyebrow, .section-label {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent);
+  }
+  h1, h2, h3 { font-weight: 650; letter-spacing: -0.02em; line-height: 1.05; }
+  p.body-text { font-size: clamp(1rem, 0.95rem + 0.2vw, 1.125rem); line-height: 1.7; color: var(--text-secondary); max-width: 38rem; }
+
+  /* ============================================================
+     FILE: css/layout.css
+     ============================================================ */
+  .container { width: 100%; max-width: 72rem; margin: 0 auto; padding: 0 clamp(1.25rem, 5vw, 4rem); }
+  section { position: relative; padding: clamp(5rem, 12vh, 9rem) 0; }
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: var(--scrollbar-track); }
+  ::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 8px; }
+
+  /* ============================================================
+     FILE: css/components/glow-card.css
+     Shared "spotlight on hover" treatment used across the site
+     ============================================================ */
+  .glow-card { --glow-max: 1; position: relative; overflow: hidden; }
+  .glow-card::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    opacity: 0; transition: opacity 0.4s ease;
+    background: radial-gradient(280px circle at var(--mx, 50%) var(--my, 50%), var(--accent-soft), transparent 65%);
+  }
+  .glow-card:hover::before { opacity: var(--glow-max); }
+  .glow-card--soft { --glow-max: 0.45; }
+.identity-card{
+    position: relative;
+    overflow: hidden;
+}
+
+.identity-card::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    padding:2px;              /* border thickness */
+
+    border-radius:20px;
+
+    background:linear-gradient(
+        90deg,
+        var(--accent),
+        var(--accent-secondary),
+        var(--accent),
+        var(--accent-secondary),
+        var(--accent)
+    );
+
+    background-size:300% 300%;
+
+    -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+
+    mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    opacity:0;
+
+    transition:opacity .25s ease;
+}
+
+.identity-card:hover::after{
+    opacity:1;
+    animation:borderRun 2s linear infinite;
+}
+
+@keyframes borderRun{
+    from{
+        background-position:0% 50%;
+    }
+    to{
+        background-position:300% 50%;
+    }
+}
+
+.skill-panel{
+    position:relative;
+    overflow:hidden;
+}
+
+/* Top */
+.skill-panel::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-30%;
+    width:30%;
+    height:2px;
+    background:linear-gradient(90deg,transparent,var(--accent),transparent);
+    animation:scanTop 2s linear infinite;
+}
+
+.scan{
+    position:absolute;
+    display:block;
+    pointer-events:none;
+}
+
+@keyframes scanTop{
+    from{ left:-30%; }
+    to{ left:100%; }
+}
+
+.certificate-card {
+  position: relative;
+  border: 1px solid var(--border);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.certificate-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  opacity: 0;
+  background: radial-gradient(
+    600px circle at var(--mx, 50%) var(--my, 50%),
+    var(--accent-soft),
+    transparent 60%
+  );
+  transition: opacity 0.3s ease;
+}
+
+.certificate-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-6px);
+}
+
+.certificate-card:hover::after {
+  opacity: 1;
+}
+
+.journey-card {
+  position: relative;
+  overflow: hidden;
+}
+
+/* the light sweep layer */
+.journey-card::before {
+  content: "";
+  position: absolute;
+  inset: -40%;
+  background: linear-gradient(
+    135deg,
+    transparent 40%,
+    rgba(255, 255, 255, 0.25),
+    transparent 60%
+  );
+
+  transform: translateX(-120%) translateY(-120%);
+  transition: transform 3s ease;
+  pointer-events: none;
+}
+
+/* trigger on hover */
+.journey-card:hover::before {
+  transform: translateX(120%) translateY(120%);
+}

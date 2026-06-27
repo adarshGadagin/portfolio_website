@@ -1,0 +1,12 @@
+  .skills-panels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+  @media (max-width: 860px) { .skills-panels { grid-template-columns: 1fr; } }
+  .skill-panel { background: var(--glass-bg); border: 1px solid var(--border); border-radius: 20px; padding: clamp(1.5rem, 3vw, 2.25rem); backdrop-filter: blur(14px); box-shadow: var(--shadow-1); }
+  .skill-panel h3 { font-size: 0.95rem; color: var(--text-tertiary); font-weight: 600; margin-bottom: 1.25rem; letter-spacing: 0.01em; }
+  .skill-cloud { display: flex; flex-wrap: wrap; gap: 0.55rem 0.7rem; }
+  .skill-item {
+    font-size: 1rem; padding: 0.3rem 0; color: var(--text-secondary);
+    transform: scale(var(--prox-scale, 1));
+    text-shadow: 0 0 calc(var(--prox-glow, 0) * 14px) var(--accent-soft);
+    transition: color 0.2s ease, transform 0.12s ease-out;
+  }
+  .skill-item.is-near { color: var(--text-primary); }

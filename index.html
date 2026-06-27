@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Adarsh Gadagin — Computer Science Engineer, in progress</title>
+<meta name="description" content="Portfolio of Adarsh Gadagin, a first-year Computer Science student at REVA University building toward intelligent software systems." />
+
+<!--
+  ============================================================
+  THEME PRE-PAINT SCRIPT
+  Runs before CSS evaluates so there's no flash of the wrong
+  theme on load. Detects system preference; the user can still
+  override manually later via the toggle.
+  ============================================================
+-->
+<script>
+  (function () {
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-theme', prefersDark ? 'dark' : 'light');
+  })();
+</script>
+
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/typography.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components/certifications.css">
+<link rel="stylesheet" href="css/components/command-palette.css">
+<link rel="stylesheet" href="css/components/connect.css">
+<link rel="stylesheet" href="css/components/easter-egg.css">
+<link rel="stylesheet" href="css/components/footer.css">
+<link rel="stylesheet" href="css/components/hero.css">
+<link rel="stylesheet" href="css/components/identity.css">
+<link rel="stylesheet" href="css/components/journey.css">
+<link rel="stylesheet" href="css/components/loader.css">
+<link rel="stylesheet" href="css/components/nav.css">
+<link rel="stylesheet" href="css/components/palette-trigger.css">
+<link rel="stylesheet" href="css/components/scroll-progress.css">
+<link rel="stylesheet" href="css/components/skills.css">
+<link rel="stylesheet" href="css/components/theme-toggle.css">
+<link rel="stylesheet" href="css/components/work.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div id="loader" aria-hidden="true">
+  <svg class="loader-mark" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+    <path pathLength="1" d="M30,82 L55,16 L80,82 M40,58 L70,58" />
+    <path pathLength="1" d="M150,18 L122,18 L122,82 L150,82 L150,55 L134,55" />
+  </svg>
+</div>
+
+<div class="grain-overlay" aria-hidden="true"></div>
+<div class="global-glow" id="globalGlow" aria-hidden="true"></div>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<div class="theme-wipe" id="themeWipe" aria-hidden="true"></div>
+
+<button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light theme">
+  <svg class="icon-sun" viewBox="0 0 24 24" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+  <svg class="icon-moon" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg>
+</button>
+
+<button class="palette-trigger" id="paletteTrigger" aria-haspopup="dialog">
+  <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+  <span class="trigger-text">Search</span>
+  <kbd>⌘K</kbd>
+</button>
+
+<nav class="side-nav" aria-label="Section navigation">
+  <div class="side-nav-item"><span class="side-nav-label">Intro</span><button class="side-nav-dot" data-nav-target="hero" aria-label="Go to introduction"></button></div>
+  <div class="side-nav-item"><span class="side-nav-label">Identity</span><button class="side-nav-dot" data-nav-target="identity" aria-label="Go to identity section"></button></div>
+  <div class="side-nav-item"><span class="side-nav-label">Journey</span><button class="side-nav-dot" data-nav-target="journey" aria-label="Go to journey section"></button></div>
+  <div class="side-nav-item"><span class="side-nav-label">Skills</span><button class="side-nav-dot" data-nav-target="skills" aria-label="Go to skills section"></button></div>
+  <div class="side-nav-item"><span class="side-nav-label">Connect</span><button class="side-nav-dot" data-nav-target="connect" aria-label="Go to connect section"></button></div>
+</nav>
+
+<main id="main">
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section id="hero" class="hero" aria-label="Introduction">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-grid"></div>
+      <div class="hero-blob b1"></div>
+      <div class="hero-blob b2"></div>
+      <div class="hero-blob b3"></div>
+    </div>
+
+    <div class="hero-kicker"><span class="kicker-dot"></span>B.Tech CSE · REVA University, Bangalore</div>
+
+    <div class="hero-name-wrap">
+      <h1 class="hero-name" id="heroName">Adarsh Gadagin</h1>
+      <div class="hero-name-beam" aria-hidden="true"></div>
+    </div>
+    <p class="hero-line">Two semesters in. Building toward systems that think.</p>
+
+    <span class="hero-meta hero-meta-left">Bengaluru, India</span>
+    <span class="hero-meta hero-meta-right">Sem 02 — 2026</span>
+
+    <div class="scroll-cue" aria-hidden="true">
+      <span class="scroll-track"><span class="scroll-dot"></span></span>
+      <span class="scroll-cue-label">Scroll</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       IDENTITY 
+       ============================================================ -->
+  <section id="identity" aria-label="Identity">
+    <div class="container">
+      
+      <span class="eyebrow" data-reveal>Identity</span>
+      <div class="identity-card glow-card" data-reveal style="margin-top:1.2rem;">
+      <p class="body-text" style="font-size:clamp(1.05rem,1.4vw,1.3rem); color:var(--text-primary); line-height:1.65; max-width:none;">
+          I'm currently in my second semester of B.Tech Computer Science at REVA University, Bangalore. Most of what's actually shaped how I think came from poking around outside the syllabus — breaking small programs on purpose, reading other people's code, and figuring git out the hard way instead of reading the docs first. I'm still mostly figuring things out. This site exists to track that honestly, not to oversell it.
+        </p>
+        <div class="identity-footnote"><span class="footnote-dot"></span>Semester 1 — 9.6 CGPA, for the record.</div>
+        <span class="identity-tags-label">Outside of class</span>
+        <div class="identity-tags">
+          <span class="tag-chip">Learning new technologies</span>
+          <span class="tag-chip">Building side projects</span>
+          <span class="tag-chip">Open source</span>
+          <span class="tag-chip">Gaming</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       JOURNEY
+       ============================================================ -->
+  <section id="journey" aria-label="Journey">
+    <div class="container">
+      <div class="journey-header" data-reveal>
+        <span class="section-label">Journey</span>
+        <h2 style="font-size:clamp(1.8rem,4vw,2.6rem); margin-top:0.8rem;">Where this is headed, and where it started.</h2>
+      </div>
+
+      <div class="journey-movements">
+        <article class="movement glow-card glow-card--soft journey-card" data-movement>
+          <span class="movement-num font-mono">01</span>
+          <div>
+            <h3>Start</h3>
+            <p class="body-text">I started where most computer science students start: a C compiler, a blinking cursor, and the slow realization that "Hello, World" is the easy part. REVA University gave me the structure — but the curiosity came from wanting to know what was happening underneath the syntax.</p>
+          </div>
+        </article>
+
+        <article class="movement glow-card glow-card--soft journey-card" data-movement>
+          <span class="movement-num font-mono">02</span>
+          <div>
+            <h3>Exploration</h3>
+            <p class="body-text">From C, I moved to C++ and Java to understand how larger systems are organized, then to Python because it let me build things faster than I could plan them. Git and GitHub became second nature early — not because a course required it, but because I wanted to actually ship things, even small ones.</p>
+          </div>
+        </article>
+
+        <article class="movement glow-card glow-card--soft journey-card" data-movement>
+          <span class="movement-num font-mono">03</span>
+          <div>
+            <h3>Now</h3>
+            <p class="body-text">Right now I'm splitting my attention between two directions that keep circling back to each other: web development, because I want to build things people can actually use, and the early fundamentals of AI and machine learning, because I want to understand the systems everyone's suddenly depending on.</p>
+          </div>
+        </article>
+
+        <article class="movement glow-card glow-card--soft journey-card" data-movement>
+          <span class="movement-num font-mono">04</span>
+          <div>
+            <h3>Direction</h3>
+            <p class="body-text">The long-term goal isn't just to write code — it's to design intelligent systems that can take a messy, real-world requirement and turn it into something scalable and dependable. I'm early. But I'm paying attention, and I'm building as I go.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS
+       ============================================================ -->
+  <section id="skills" aria-label="Skills">
+    <div class="container">
+      <div data-reveal style="margin-bottom:1rem;">
+        <span class="section-label">Skills</span>
+        <h2 style="font-size:clamp(1.8rem,4vw,2.6rem); margin-top:0.8rem;">What I work with.</h2>
+      </div>
+
+      <div class="skills-panels" data-reveal>
+        <div class="skill-panel glow-card">
+          <h3>Languages</h3>
+          <div class="skill-cloud" data-magnetic-cloud>
+            <span class="skill-item">C</span>
+            <span class="skill-item">C++</span>
+            <span class="skill-item">Java</span>
+            <span class="skill-item">Python</span>
+          </div>
+        </div>
+        <div class="skill-panel glow-card">
+          <h3>Development Tools</h3>
+          <div class="skill-cloud" data-magnetic-cloud>
+            <span class="skill-item">Git</span>
+            <span class="skill-item">GitHub</span>
+            <span class="skill-item">VS Code</span>
+          </div>
+        </div>
+        <div class="skill-panel glow-card">
+          <h3>Currently Exploring</h3>
+          <div class="skill-cloud" data-magnetic-cloud>
+            <span class="skill-item">Web Development</span>
+            <span class="skill-item">AI / Machine Learning</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CERTIFICATIONS
+       ============================================================ -->
+  <section id="certifications" aria-label="Certifications">
+    <div class="container">
+      <div data-reveal style="margin-bottom:1rem;">
+        <span class="section-label">Certifications</span>
+        <h2 style="font-size:clamp(1.6rem,3.5vw,2.2rem); margin-top:0.8rem;">A little supporting evidence.</h2>
+      </div>
+      <div class="cert-grid" data-reveal>
+        <div class="cert-badge glow-card glow-card--soft certificate-card">
+          <div class="cert-badge-mark">IBM</div>
+          <div class="cert-badge-text"><strong>Python for Data Science</strong><span>IBM SkillBuild</span></div>
+        </div>
+        <div class="cert-badge glow-card glow-card--soft certificate-card">
+          <div class="cert-badge-mark">IBM</div>
+          <div class="cert-badge-text"><strong>Data Analysis using Python</strong><span>IBM SkillBuild</span></div>
+        </div>
+        <div class="cert-badge glow-card glow-card--soft certificate-card">
+          <div class="cert-badge-mark">IBM</div>
+          <div class="cert-badge-text"><strong>Data Visualization using Python</strong><span>IBM SkillBuild</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONNECT
+       ============================================================ -->
+  <section id="connect" aria-label="Connect">
+    <div class="container">
+      <div data-reveal>
+        <span class="section-label">Connect</span>
+        <h2 style="font-size:clamp(1.8rem,4vw,2.6rem); margin-top:0.8rem; max-width:32rem;">Always glad to talk about what I'm building.</h2>
+      </div>
+
+      <nav class="connect-list" data-reveal aria-label="Social and contact links">
+        <a class="connect-row glow-card glow-card--soft" href="https://github.com/adarshGadagin" target="_blank" rel="noopener">GitHub <span class="arrow">→</span></a>
+        <a class="connect-row glow-card glow-card--soft" href="https://www.linkedin.com/in/adarsh-gadagin-281037369/" target="_blank" rel="noopener">LinkedIn <span class="arrow">→</span></a>
+        <a class="connect-row glow-card glow-card--soft" href="https://leetcode.com/u/Adarsh_Gadagin/" target="_blank" rel="noopener">LeetCode <span class="arrow">→</span></a>
+        <a class="connect-row glow-card glow-card--soft" href="https://x.com/AdarshGadagin" target="_blank" rel="noopener">X <span class="arrow">→</span></a>
+        <a class="connect-row glow-card glow-card--soft" href="mailto:adarshgadagin@gmail.com">Email <span class="arrow">→</span></a>
+      </nav>
+    </div>
+  </section>
+
+  <footer data-reveal>
+    <div class="container footer-row">
+      <span>Designed &amp; built by Adarsh Gadagin</span>
+      <span>Bengaluru, India · 2026</span>
+    </div>
+  </footer>
+
+</main>
+
+<div class="palette-overlay" id="paletteOverlay" role="dialog" aria-modal="true" aria-label="Command palette">
+  <div class="palette-box">
+    <div class="palette-input-row">
+      <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input type="text" class="palette-input" id="paletteInput" placeholder="Search actions..." aria-label="Search actions" autocomplete="off" />
+    </div>
+    <div class="palette-list" id="paletteList" role="listbox"></div>
+  </div>
+</div>
+
+<div class="egg-overlay" id="eggOverlay" aria-hidden="true">
+  <p>🎮 Secret found.<br>Now go build something.</p>
+</div>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>

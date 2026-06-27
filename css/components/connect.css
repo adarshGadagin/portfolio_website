@@ -1,0 +1,10 @@
+  .connect-list { margin-top: 2.5rem; border-top: 1px solid var(--border); }
+  .connect-row {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.4rem 1rem; margin: 0 -1rem; border-bottom: 1px solid var(--border);
+    font-size: clamp(1.2rem, 3vw, 1.6rem); border-radius: 12px;
+    transition: padding-left 0.3s ease, color 0.3s ease;
+  }
+  .connect-row:hover { padding-left: 1.6rem; color: var(--accent); }
+  .connect-row .arrow { opacity: 0; transform: translateX(-6px); transition: opacity 0.3s ease, transform 0.3s ease; }
+  .connect-row:hover .arrow { opacity: 1; transform: translateX(0); }

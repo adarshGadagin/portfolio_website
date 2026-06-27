@@ -1,0 +1,1 @@
+  .scroll-progress { position: fixed; top: 0; left: 0; height: 2px; z-index: 45; background: linear-gradient(90deg, var(--accent), var(--accent-secondary)); width: 0%; transition: width 0.1s linear; }

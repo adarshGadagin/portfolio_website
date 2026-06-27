@@ -1,0 +1,11 @@
+  .identity-card { background: var(--glass-bg); border: 1px solid var(--border); border-radius: 20px; padding: clamp(1.75rem, 4vw, 2.75rem); backdrop-filter: blur(14px); box-shadow: var(--shadow-1); max-width: 42rem; position: relative; overflow: hidden; }
+  .identity-footnote { display: flex; align-items: center; gap: 0.55rem; font-size: 0.82rem; color: var(--text-tertiary); margin-top: 1.1rem; }
+  .footnote-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent-warm); flex-shrink: 0; }
+  .identity-tags-label { display: block; font-family: ui-monospace, monospace; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-tertiary); margin-top: 1.85rem; margin-bottom: 0.7rem; }
+  .identity-tags { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+  .tag-chip {
+    font-size: 0.82rem; padding: 0.45rem 0.9rem; border-radius: 999px;
+    border: 1px solid var(--border); color: var(--text-secondary);
+    background: var(--bg); transition: border-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+  }
+  .tag-chip:hover { border-color: var(--accent); color: var(--text-primary); transform: translateY(-2px); }

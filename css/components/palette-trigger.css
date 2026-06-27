@@ -1,0 +1,10 @@
+  .palette-trigger {
+    position: fixed; top: clamp(1.25rem, 3vh, 2rem); left: clamp(1.25rem, 4vw, 2.5rem); z-index: 40;
+    display: flex; align-items: center; gap: 0.5rem; padding: 0.5rem 0.85rem; border-radius: 999px;
+    border: 1px solid var(--border); background: var(--glass-bg); backdrop-filter: blur(14px);
+    color: var(--text-secondary); font-size: 0.78rem; box-shadow: var(--shadow-1);
+    transition: transform 0.15s ease-out, box-shadow 0.3s ease, color 0.3s ease;
+  }
+  .palette-trigger:hover { box-shadow: var(--shadow-2); color: var(--text-primary); }
+  .palette-trigger kbd { font-family: ui-monospace, monospace; background: var(--border); padding: 0.1rem 0.4rem; border-radius: 5px; font-size: 0.68rem; }
+  @media (max-width: 640px) { .palette-trigger .trigger-text { display: none; } }

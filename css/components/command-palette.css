@@ -1,0 +1,17 @@
+  .palette-overlay {
+    position: fixed; inset: 0; z-index: 80; background: rgba(0,0,0,0.45); backdrop-filter: blur(6px);
+    display: flex; align-items: flex-start; justify-content: center; padding-top: clamp(4rem, 14vh, 9rem);
+    opacity: 0; visibility: hidden; transition: opacity 0.2s ease;
+  }
+  .palette-overlay.is-open { opacity: 1; visibility: visible; }
+  .palette-box { width: min(560px, 92vw); background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 18px; box-shadow: var(--shadow-3); transform: scale(0.96) translateY(-6px); transition: transform 0.2s ease; overflow: hidden; }
+  .palette-overlay.is-open .palette-box { transform: scale(1) translateY(0); }
+  .palette-input-row { display: flex; align-items: center; gap: 0.75rem; padding: 1rem 1.2rem; border-bottom: 1px solid var(--border); }
+  .palette-input-row svg { width: 18px; height: 18px; stroke: var(--text-tertiary); fill: none; stroke-width: 1.6; flex-shrink: 0; }
+  .palette-input { flex: 1; border: none; background: transparent; outline: none; font-size: 1rem; color: var(--text-primary); font-family: inherit; }
+  .palette-input::placeholder { color: var(--text-tertiary); }
+  .palette-list { max-height: 320px; overflow-y: auto; padding: 0.5rem; }
+  .palette-group-label { font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-tertiary); padding: 0.6rem 0.7rem 0.3rem; }
+  .palette-item { width: 100%; text-align: left; display: flex; align-items: center; justify-content: space-between; background: none; border: none; border-radius: 10px; padding: 0.65rem 0.7rem; color: var(--text-secondary); font-size: 0.92rem; }
+  .palette-item.is-active, .palette-item:hover { background: var(--accent-soft); color: var(--text-primary); }
+  .palette-empty { padding: 1.2rem; text-align: center; color: var(--text-tertiary); font-size: 0.88rem; }

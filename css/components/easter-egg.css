@@ -1,0 +1,8 @@
+  .egg-overlay {
+    position: fixed; inset: 0; z-index: 90; cursor: pointer;
+    background: radial-gradient(circle at 50% 40%, var(--accent-warm-soft, var(--accent-soft)), var(--bg) 70%);
+    display: flex; align-items: center; justify-content: center; text-align: center; padding: 2rem;
+    opacity: 0; visibility: hidden; transition: opacity 0.5s ease, visibility 0.5s ease;
+  }
+  .egg-overlay.is-active { opacity: 1; visibility: visible; }
+  .egg-overlay p { font-size: clamp(1.1rem, 3vw, 1.6rem); color: var(--text-primary); max-width: 30rem; }
